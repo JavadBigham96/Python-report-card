@@ -92,7 +92,7 @@ To finish entering students, type `end` as the student name.
 
 ## 👨‍💻 Developer | توسعه‌دهنده
 
-Reza Shekih
+Javad Bahrami
 
 ---
 
